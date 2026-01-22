@@ -33,13 +33,13 @@
       <td><strong>The Listener</strong></td>
       <td><strong>Vercel</strong></td>
       <td>Handles Slash Commands (<code>/track</code>, <code>/add_stock</code>)</td>
-      <td>Private Repo</td>
+      <td><a href="https://github.com/ppanturat/tracker-bot-listener" target="_blank">GitHub</a></td>
     </tr>
     <tr>
       <td><strong>The Watcher</strong></td>
       <td><strong>GitHub Actions</strong></td>
       <td>Runs Scheduled Checks (Daily & 30-min)</td>
-      <td>Public Repo</td>
+      <td><a href="https://github.com/ppanturat/tracker-bot" target="_blank">GitHub</a></td>
     </tr>
   </tbody>
 </table>
@@ -80,7 +80,6 @@
 <hr>
 
 <h1>👂 Step 2: The Listener (Vercel)</h1>
-<p><em>This component lives in your <strong>Private</strong> Repository (<code>tracker-bot-listener</code>).</em></p>
 
 <h3>2.1 File Structure</h3>
 <p>This repository handles the API endpoint for Discord.</p>
@@ -132,7 +131,6 @@
 <hr>
 
 <h1>👀 Step 3: The Watcher (GitHub Actions)</h1>
-<p><em>This component lives in your <strong>Public</strong> Repository (<code>tracker-watcher</code>).</em></p>
 
 <h3>3.1 Workflow Configuration</h3>
 <p>The watcher runs on two schedules using GitHub Actions.</p>
